@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>آسيا ستور</title>
+<meta name="claude:search" content="متجر إلكتروني عربي لبيع الهواتف والسماعات والساعات والأجهزة المنزلية، مع حجز صيانة وتتبع طلب. الزائر يتصفح ويبحث ويضيف للسلة ويرسل طلب، وشاشة ترحيب ثلاثية الأبعاد، ولوحة تحكم تدير المنتجات والأسعار والبنرات وأكواد الخصم. Arabic RTL electronics store demo, purple and pink gradient look, with an admin panel.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#6c478a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='98 90 450 452'%3E%3Cpath d='M144 140H446A52 52 0 0 1 498 192V440A52 52 0 0 1 446 492H192A52 52 0 0 1 166 397L360 286' fill='none' stroke='%23db5f98' stroke-width='88'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/plex-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/admin.css">
+<link rel="stylesheet" href="css/intro.css">
+<script>/* الترحيب يظهر مرة بكل زيارة، وما يظهر إذا الرابط يودي لصفحة محددة */
+(()=>{let seen=0;try{seen=sessionStorage.getItem('asia-intro')}catch{}const h=location.hash.slice(1);if((seen&&h!=='welcome')||(h&&h!=='home'&&h!=='welcome')||window.claude?.hot?.data?.draft)document.documentElement.classList.add('no-intro')})()</script>
+</head>
+<body>
+<div id="intro" class="intro" role="dialog" aria-modal="true" aria-label="أهلاً بيك بآسيا ستور" data-w="1283644" data-t="932736">
+  <div class="in-bg"></div>
+  <div class="in-l"><i></i></div>
+  <div class="in-st"><canvas hidden></canvas><img alt="لوغو آسيا ستور تحيط به هواتف وسماعات وأجهزة منزلية" hidden></div>
+  <div class="in-t">
+    <h1 aria-label="متجر مليء بالتطور"><span aria-hidden="true">متجر مليء بالتط<span class="kash"></span>ور</span></h1>
+    <p>وجهتك لاكتشاف أحدث الأجهزة الذكية</p>
+    <button class="go">ابدأ التسوق<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></button>
+  </div>
+  <button class="skip-i">تخطي</button>
+</div>
+<div id="app"><div class="boot"><b>آسيا ستور</b><span>المتجر ينفتح…</span></div></div>
+<script type="module" src="js/intro.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
