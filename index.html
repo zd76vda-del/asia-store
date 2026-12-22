@@ -11,15 +11,16 @@
 <link rel="preload" href="fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
 <link rel="stylesheet" href="css/admin.css">
-<link rel="stylesheet" href="css/intro.css">
+<link rel="stylesheet" href="css/intro.css?v=2">
 <script>/* الترحيب يظهر مرة بكل زيارة، وما يظهر إذا الرابط يودي لصفحة محددة */
 (()=>{let seen=0;try{seen=sessionStorage.getItem('asia-intro')}catch{}const h=location.hash.slice(1);if((seen&&h!=='welcome')||(h&&h!=='home'&&h!=='welcome')||window.claude?.hot?.data?.draft)document.documentElement.classList.add('no-intro')})()</script>
 </head>
 <body>
-<div id="intro" class="intro" role="dialog" aria-modal="true" aria-label="أهلاً بيك بآسيا ستور" data-w="1283644" data-t="932736">
+<div id="intro" class="intro" role="dialog" aria-modal="true" aria-label="أهلاً بيك بآسيا ستور" data-w="1283644" data-t="932736" data-p="495645">
   <div class="in-bg"></div>
   <div class="in-l"><i></i></div>
-  <div class="in-st"><canvas hidden></canvas><img alt="لوغو آسيا ستور تحيط به هواتف وسماعات وأجهزة منزلية" hidden></div>
+  <video class="in-ph" muted playsinline disablepictureinpicture hidden></video>
+  <div class="in-st"><canvas hidden></canvas><img alt="لوغو آسيا ستور تحيط به هواتف وسماعات وأجهزة منزلية" hidden><svg class="in-line" viewBox="98 90 450 452" aria-hidden="true"><defs><linearGradient id="il" gradientUnits="userSpaceOnUse" x1="130" y1="110" x2="530" y2="520"><stop stop-color="#ff8a62"/><stop offset=".3" stop-color="#ff2f82"/><stop offset=".55" stop-color="#d83aa0"/><stop offset=".78" stop-color="#7a56dc"/><stop offset="1" stop-color="#3f86f5"/></linearGradient></defs><path pathLength="1" d="M144 140H446A52 52 0 0 1 498 192V440A52 52 0 0 1 446 492H192A52 52 0 0 1 166 397L360 286" fill="none" stroke="url(#il)" stroke-width="88"/></svg><div class="in-fly"></div></div>
   <div class="in-t">
     <h1 aria-label="متجر مليء بالتطور"><span aria-hidden="true">متجر مليء بالتط<span class="kash"></span>ور</span></h1>
     <p>وجهتك لاكتشاف أحدث الأجهزة الذكية</p>
@@ -28,7 +29,7 @@
   <button class="skip-i">تخطي</button>
 </div>
 <div id="app"><div class="boot"><b>آسيا ستور</b><span>المتجر ينفتح…</span></div></div>
-<script type="module" src="js/intro.js"></script>
+<script type="module" src="js/intro.js?v=2"></script>
 <script type="module" src="js/app.js"></script>
 </body>
 </html>
